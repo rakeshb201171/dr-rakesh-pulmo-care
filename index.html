@@ -4,122 +4,170 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr Rakesh Pulmo Care Centre | Kollam, Kerala</title>
-<meta name="description" content="Dr Rakesh Pulmo Care Centre provides specialist care for lung diseases, asthma, allergy, COPD and sleep disorders in Kollam, Kerala.">
+<meta name="theme-color" content="#073b68">
+<title>Dr. Rakesh Pulmo Care Centre | Kollam</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#263746;background:#f4f9fc;line-height:1.6}
-header{background:#073b68;color:white;padding:28px 18px;text-align:center}
-header h1{margin:0;font-size:30px}
-header p{margin:6px 0}
-nav{background:#075b89;padding:13px;text-align:center;position:sticky;top:0}
-nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
-.hero{background:linear-gradient(135deg,#e4f5ff,#fff);text-align:center;padding:40px 18px}
-.hero img{width:190px;height:210px;object-fit:cover;border-radius:18px;border:5px solid white;box-shadow:0 4px 15px #aab}
-h2{color:#075b89}
-.hero h2{font-size:28px}
-.btn{display:inline-block;background:#087c55;color:white;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold;margin:8px}
-section{max-width:1050px;margin:25px auto;padding:25px;background:white;border-radius:14px;box-shadow:0 2px 12px #dce6ec}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
-.item{background:#edf7fc;padding:18px;border-radius:10px}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,"Noto Sans Malayalam",sans-serif;background:#f3f8fc;color:#243747;line-height:1.7}
+header{background:linear-gradient(120deg,#062b50,#087b9b);color:white;text-align:center;padding:35px 15px 27px}
+.logo{font-size:13px;letter-spacing:3px;color:#a8e8f2;font-weight:bold}
+header h1{font-size:clamp(27px,5vw,43px);line-height:1.25;margin:12px 0;font-weight:800}
+header p{margin:5px;font-size:16px}
+.language{background:white;color:#075b89;border:0;padding:11px 20px;border-radius:25px;font-weight:bold;cursor:pointer;margin-top:15px}
+nav{background:#062b50;text-align:center;padding:13px 5px;position:sticky;top:0;z-index:5}
+nav a{color:white;text-decoration:none;margin:0 13px;font-size:14px;font-weight:bold}
+.hero{text-align:center;padding:45px 15px;background:linear-gradient(135deg,#e2f5fa,#fff)}
+.hero img{width:210px;height:235px;object-fit:cover;border-radius:20px;border:6px solid white;box-shadow:0 8px 25px #9eb9c9}
+.hero h2{color:#075b89;font-size:30px;margin:20px 0 5px}
+.hero p{max-width:650px;margin:10px auto 20px}
+.button{display:inline-block;background:#079b83;color:white;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{max-width:1080px;margin:30px auto;padding:30px 25px;background:white;border-radius:16px;box-shadow:0 5px 20px #dce7ee}
+h2{color:#075b89;margin-top:0}
+.section-title{text-align:center;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.item{background:#edf7fb;border-left:4px solid #079b83;padding:20px;border-radius:12px}
 .item h3{color:#075b89;margin-top:0}
-footer{background:#073b68;color:white;text-align:center;padding:25px}
-footer a{color:white}
-.small{font-size:14px;color:#647582}
+.doctor{text-align:center}
+.doctor ul{display:inline-block;text-align:left}
+footer{background:#062b50;color:white;text-align:center;padding:35px 15px;margin-top:35px}
+footer h2{color:white}
+.small{font-size:13px;color:#d3e5ef}
 @media(max-width:600px){
-header h1{font-size:23px}
-nav a{display:inline-block;margin:5px;font-size:13px}
-section{margin:14px;padding:18px}
+nav a{display:inline-block;margin:5px 7px;font-size:12px}
+section{margin:15px;padding:22px 17px}
+.hero img{width:180px;height:205px}
 }
 </style>
 </head>
 <body>
 
 <header>
-<h1>Dr. Rakesh Pulmo Care Centre</h1>
-<p>Specialist Lung • Allergy • Asthma • Sleep Care</p>
-<p>Kollam, Kerala</p>
+<div class="logo">SPECIALIST RESPIRATORY CARE</div>
+<h1 data-en="DR. RAKESH PULMO CARE CENTRE"
+data-ml="ഡോ. രാകേഷ് പൾമോ കെയർ സെന്റർ">
+DR. RAKESH PULMO CARE CENTRE</h1>
+<p data-en="Lung • Allergy • Asthma • Sleep Medicine"
+data-ml="ശ്വാസകോശം • അലർജി • ആസ്ത്മ • സ്ലീപ്പ് മെഡിസിൻ">
+Lung • Allergy • Asthma • Sleep Medicine</p>
+<p data-en="Kollam, Kerala"
+data-ml="കൊല്ലം, കേരളം">Kollam, Kerala</p>
+<button class="language" onclick="toggleLanguage()" id="langBtn">മലയാളം</button>
 </header>
 
 <nav>
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#doctor">Doctor</a>
-<a href="#timings">Timings</a>
-<a href="#contact">Contact</a>
+<a href="#about" data-en="About" data-ml="ഞങ്ങളെക്കുറിച്ച്">About</a>
+<a href="#doctor" data-en="Doctor" data-ml="ഡോക്ടർ">Doctor</a>
+<a href="#services" data-en="Services" data-ml="സേവനങ്ങൾ">Services</a>
+<a href="#contact" data-en="Contact" data-ml="ബന്ധപ്പെടുക">Contact</a>
 </nav>
 
 <div class="hero">
 <img src="Dr_Rakesh_Doctor_Photo.jpg" alt="Dr Rakesh Kumar B">
-<h2>Breathe Better. Live Healthier.</h2>
-<p>Comprehensive care for respiratory diseases, allergies, asthma and sleep disorders.</p>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">Book Appointment on WhatsApp</a>
+<h2 data-en="Breathe Better. Live Healthier."
+data-ml="നന്നായി ശ്വസിക്കൂ. ആരോഗ്യത്തോടെ ജീവിക്കൂ.">
+Breathe Better. Live Healthier.</h2>
+<p data-en="Expert care for lung diseases, allergy, asthma and sleep-related breathing disorders."
+data-ml="ശ്വാസകോശ രോഗങ്ങൾ, അലർജി, ആസ്ത്മ, ഉറക്കവുമായി ബന്ധപ്പെട്ട ശ്വസനപ്രശ്നങ്ങൾ എന്നിവയ്ക്ക് വിദഗ്ധ ചികിത്സ.">
+Expert care for lung diseases, allergy, asthma and sleep-related breathing disorders.
+</p>
 </div>
 
 <section id="about">
-<h2>Welcome to Dr. Rakesh Pulmo Care Centre</h2>
-<p>Dedicated to providing compassionate, evidence-based care for respiratory and allergic disorders. Our goal is to improve breathing, sleep and overall quality of life.</p>
+<h2 class="section-title" data-en="Welcome to Our Centre"
+data-ml="ഞങ്ങളുടെ കേന്ദ്രത്തിലേക്ക് സ്വാഗതം">Welcome to Our Centre</h2>
+<p data-en="We are dedicated to comprehensive, compassionate and evidence-based respiratory care. Our mission is to improve breathing, sleep and quality of life."
+data-ml="ശ്വാസകോശ രോഗങ്ങൾക്ക് സമഗ്രവും കരുതലോടെയും ശാസ്ത്രീയവുമായ ചികിത്സ നൽകുകയാണ് ഞങ്ങളുടെ ലക്ഷ്യം. ശ്വസനം, ഉറക്കം, ജീവിതനിലവാരം എന്നിവ മെച്ചപ്പെടുത്താൻ ഞങ്ങൾ പ്രതിജ്ഞാബദ്ധരാണ്.">
+We are dedicated to comprehensive, compassionate and evidence-based respiratory care. Our mission is to improve breathing, sleep and quality of life.
+</p>
 </section>
 
-<section id="doctor">
-<h2>Meet Your Doctor</h2>
+<section id="doctor" class="doctor">
+<h2 data-en="Meet Your Doctor" data-ml="നിങ്ങളുടെ ഡോക്ടറെ പരിചയപ്പെടാം">Meet Your Doctor</h2>
 <h3>Dr. Rakesh Kumar B</h3>
-<p><strong>Consultant Pulmonologist | Chest Physician</strong></p>
+<p data-en="Consultant Pulmonologist & Chest Physician"
+data-ml="കൺസൾട്ടന്റ് പൾമണോളജിസ്റ്റ് & ചെസ്റ്റ് ഫിസിഷ്യൻ">
+Consultant Pulmonologist & Chest Physician</p>
 <ul>
 <li>MD – Pulmonary Medicine</li>
 <li>MD – Anaesthesia & Critical Care</li>
-<li>Allergy and Asthma Specialist</li>
-<li>Sleep Medicine and Respiratory Care</li>
-<li>Critical Care Experience</li>
+<li data-en="Allergy & Asthma Specialist" data-ml="അലർജി & ആസ്ത്മ സ്പെഷ്യലിസ്റ്റ്">Allergy & Asthma Specialist</li>
+<li data-en="Sleep Medicine" data-ml="സ്ലീപ്പ് മെഡിസിൻ">Sleep Medicine</li>
+<li data-en="Critical Care" data-ml="ക്രിട്ടിക്കൽ കെയർ">Critical Care</li>
 </ul>
-<p>Expertise • Compassion • Trust</p>
+<p><strong>Expertise • Compassion • Trust</strong></p>
 </section>
 
 <section id="services">
-<h2>Our Specialities & Services</h2>
-<div class="grid">
-<div class="item"><h3>Asthma & Allergy</h3><p>Asthma evaluation, allergy testing and immunotherapy.</p></div>
-<div class="item"><h3>COPD</h3><p>Diagnosis, inhaler optimisation and long-term care.</p></div>
-<div class="item"><h3>Sleep Medicine</h3><p>Snoring, obstructive sleep apnoea and sleep disorders.</p></div>
-<div class="item"><h3>Interstitial Lung Disease</h3><p>Assessment and follow-up of ILD and other lung conditions.</p></div>
-<div class="item"><h3>Pulmonary Function Test</h3><p>Spirometry and respiratory function assessment.</p></div>
-<div class="item"><h3>Respiratory Infections</h3><p>Pneumonia, persistent cough and chest infections.</p></div>
-<div class="item"><h3>Smoking-related Lung Disease</h3><p>Smoking cessation support and respiratory evaluation.</p></div>
-<div class="item"><h3>Sleep Study</h3><p>Evaluation of suspected sleep-related breathing disorders.</p></div>
-</div>
-</section>
-
-<section id="timings">
-<h2>Consultation Locations & Timings</h2>
+<h2 class="section-title" data-en="Our Specialities & Services"
+data-ml="ഞങ്ങളുടെ ചികിത്സാ വിഭാഗങ്ങളും സേവനങ്ങളും">Our Specialities & Services</h2>
 <div class="grid">
 <div class="item">
-<h3>Kundara Hospital</h3>
-<p>Morning: 9:00 AM – 1:00 PM</p>
+<h3 data-en="Asthma & Allergy" data-ml="ആസ്ത്മ & അലർജി">Asthma & Allergy</h3>
+<p data-en="Asthma care, allergy evaluation, skin testing and immunotherapy."
+data-ml="ആസ്ത്മ ചികിത്സ, അലർജി പരിശോധന, സ്കിൻ ടെസ്റ്റിംഗ്, ഇമ്മ്യൂണോതെറാപ്പി.">Asthma care, allergy evaluation, skin testing and immunotherapy.</p>
 </div>
 <div class="item">
-<h3>Home Clinic – Vettikkavala</h3>
-<p>Monday, Wednesday & Friday</p>
-<p>Morning: 7:00 AM – 8:00 AM</p>
-<p>Evening: 7:00 PM – 9:00 PM</p>
+<h3>COPD</h3>
+<p data-en="Diagnosis, inhaler optimisation and long-term respiratory care."
+data-ml="രോഗനിർണയം, ഇൻഹേലർ ചികിത്സയുടെ ക്രമീകരണം, തുടർപരിചരണം.">Diagnosis, inhaler optimisation and long-term respiratory care.</p>
+</div>
+<div class="item">
+<h3 data-en="Sleep Medicine" data-ml="സ്ലീപ്പ് മെഡിസിൻ">Sleep Medicine</h3>
+<p data-en="Snoring, sleep apnoea and sleep-related breathing disorders."
+data-ml="കൂർക്കംവലി, സ്ലീപ് അപ്നിയ, ഉറക്കവുമായി ബന്ധപ്പെട്ട ശ്വസനപ്രശ്നങ്ങൾ.">Snoring, sleep apnoea and sleep-related breathing disorders.</p>
+</div>
+<div class="item">
+<h3>ILD</h3>
+<p data-en="Assessment and follow-up of interstitial lung diseases."
+data-ml="ഇന്റർസ്റ്റീഷ്യൽ ലങ് ഡിസീസ് പരിശോധനയും തുടർചികിത്സയും.">Assessment and follow-up of interstitial lung diseases.</p>
+</div>
+<div class="item">
+<h3 data-en="Pulmonary Function Test" data-ml="പൾമണറി ഫംഗ്ഷൻ ടെസ്റ്റ്">Pulmonary Function Test</h3>
+<p data-en="Spirometry and lung function assessment."
+data-ml="സ്പൈറോമെട്രി, ശ്വാസകോശ പ്രവർത്തന പരിശോധന.">Spirometry and lung function assessment.</p>
+</div>
+<div class="item">
+<h3 data-en="Respiratory Infections" data-ml="ശ്വാസകോശ അണുബാധകൾ">Respiratory Infections</h3>
+<p data-en="Pneumonia, persistent cough and chest infections."
+data-ml="ന്യൂമോണിയ, വിട്ടുമാറാത്ത ചുമ, നെഞ്ചിലെ അണുബാധകൾ.">Pneumonia, persistent cough and chest infections.</p>
 </div>
 </div>
-<p class="small">Please confirm consultation availability before visiting. Timings may change.</p>
 </section>
 
 <section id="contact">
-<h2>Book Your Consultation</h2>
-<p>For appointments and enquiries, contact us through WhatsApp.</p>
-<a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">WhatsApp Appointment</a>
-<p><strong>Website:</strong> www.balajipulmo.com</p>
-<p><strong>Location:</strong> Vettikkavala, Kollam, Kerala</p>
+<h2 class="section-title" data-en="Contact & Appointments"
+data-ml="ബന്ധപ്പെടലും അപ്പോയിന്റ്മെന്റും">Contact & Appointments</h2>
+<p><strong>Dr. Rakesh Pulmo Care Centre</strong></p>
+<p data-en="Vettikkavala, Kollam, Kerala"
+data-ml="വെട്ടിക്കവല, കൊല്ലം, കേരളം">Vettikkavala, Kollam, Kerala</p>
+<p>Website: www.balajipulmo.com</p>
+<p data-en="For consultation timings and appointments, please contact the clinic."
+data-ml="കൺസൾട്ടേഷൻ സമയത്തിനും അപ്പോയിന്റ്മെന്റിനും ക്ലിനിക്കുമായി ബന്ധപ്പെടുക.">
+For consultation timings and appointments, please contact the clinic.
+</p>
 </section>
 
 <footer>
-<h3>Dr. Rakesh Pulmo Care Centre</h3>
-<p>Breathe Better. Live Healthier.</p>
-<p>© 2027 Dr. Rakesh Pulmo Care Centre</p>
-<p class="small">This website provides general health information and does not replace an individual medical consultation.</p>
+<h2>DR. RAKESH PULMO CARE CENTRE</h2>
+<p data-en="Breathe Better. Live Healthier."
+data-ml="നന്നായി ശ്വസിക്കൂ. ആരോഗ്യത്തോടെ ജീവിക്കൂ.">
+Breathe Better. Live Healthier.</p>
+<p>www.balajipulmo.com</p>
+<p class="small">© 2027 Dr. Rakesh Pulmo Care Centre. All rights reserved.</p>
 </footer>
 
+<script>
+let currentLanguage="en";
+function toggleLanguage(){
+currentLanguage=currentLanguage==="en"?"ml":"en";
+document.documentElement.lang=currentLanguage;
+document.querySelectorAll("[data-en]").forEach(el=>{
+el.textContent=el.getAttribute("data-"+currentLanguage);
+});
+document.getElementById("langBtn").textContent=
+currentLanguage==="en"?"മലയാളം":"English";
+}
+</script>
 </body>
 </html>
