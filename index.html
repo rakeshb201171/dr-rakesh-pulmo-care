@@ -174,13 +174,52 @@ currentLanguage==="en"?"മലയാളം":"English";
 <h2>Contact Dr Rakesh Pulmo Care Centre</h2>
 
 <p>
-  <strong>Call:</strong>
-  <a href="tel:+916238983770">6238983770</a>
+  
 </p>
+<section id="contact" class="contact-section">
+  <h2>Contact Dr Rakesh Pulmo Care Centre</h2>
 
-<p>
-  <strong>WhatsApp:</strong>
-  <a href="https://wa.me/919544227087" target="_blank">
-    9544227087
+  <a class="contact-btn call-btn"
+     href="tel:+916238983770">
+    <span>☎</span>
+    <span>Call: 6238983770</span>
   </a>
-</p>
+
+  <a class="contact-btn whatsapp-btn"
+     href="https://wa.me/919544227087"
+     target="_blank">
+    <span>☘</span>
+    <span>WhatsApp: 9544227087</span>
+  </a>
+</section>
+
+<style>
+.contact-section {
+  text-align: center;
+  padding: 40px 18px;
+  background: #f4f8fc;
+  border-radius: 18px;
+}
+.contact-section h2 {
+  color: #102c50;
+  margin-bottom: 25px;
+}
+.contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 340px;
+  margin: 14px auto;
+  padding: 16px;
+  border-radius: 12px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  box-shadow: 0 5px 14px #0002;
+}
+.call-btn { background: #1769aa; }
+.whatsapp-btn { background: #20a85a; }
+.contact-btn:hover { opacity: .88; }
+</style>
